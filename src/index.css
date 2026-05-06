@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;800;900&family=Barlow:wght@400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-serif: "Libre+Baskerville", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-stone-950: #0a0a0a;
+  --color-stone-925: #0c0c0c;
+  --color-stone-900: #0f0f0f;
+  --color-stone-850: #141414;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-stone-950);
+  color: var(--color-stone-300);
+}
+
+h1, h2, .font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
